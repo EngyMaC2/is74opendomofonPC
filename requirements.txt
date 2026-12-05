@@ -1,0 +1,9 @@
+# Runtime (versions pinned for reproducible PyInstaller builds)
+httpx==0.28.1
+cryptography==51.0.1
+PySide6==6.9.3
+
+# Tests only: not needed to run the app and not bundled into the EXE.
+# The client tests use httpx.MockTransport; respx is kept for ad-hoc debugging.
+pytest==9.2.0
+respx==0.23.1
